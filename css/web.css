@@ -508,3 +508,14 @@
   .wa, .wa__bola, .wa__bola svg, .wa__bola::before, .wa__bola::after, .wa__punto, .barra { animation: none !important; }
 }
 @media print { .wa, .barra { display: none; } }
+
+/* Webs reales (06/12/2026) */
+.webs--reales { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.webs--reales .web:nth-child(n) { margin-top: 0; }
+.web__ir { display: block; color: inherit; text-decoration: none; }
+.web__ir:focus-visible { outline: 3px solid var(--bermellon); outline-offset: 4px; border-radius: var(--radio); }
+.webs__sub { margin: clamp(40px, 5vw, 64px) 0 clamp(18px, 2.4vw, 28px); font: 500 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gris); }
+@media (max-width: 860px) {
+  .webs--reales { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .webs--reales .web { flex: 0 0 min(78vw, 360px); scroll-snap-align: start; }
+}
