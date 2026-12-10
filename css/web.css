@@ -519,3 +519,11 @@
   .webs--reales { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
   .webs--reales .web { flex: 0 0 min(78vw, 360px); scroll-snap-align: start; }
 }
+
+/* Enlaces a las páginas interiores (SEO, 10/12/2026) */
+.pie__enlaces { margin: 0 0 14px; font-size: 15px; line-height: 1.8; max-width: 70ch; }
+.pie__enlaces a { color: var(--papel); text-decoration: underline; text-underline-offset: .2em; }
+.pie__enlaces a:hover { color: var(--rotulador); }
+.suite__entrada a, .sec__texto a { text-decoration: underline; text-underline-offset: .18em; }
+.tarifa h3 a { text-decoration: none; }
+.tarifa h3 a:hover { text-decoration: underline; }
