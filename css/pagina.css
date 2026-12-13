@@ -47,12 +47,15 @@ a:hover { color: var(--bermellon); }
 .cab__nav { display: flex; gap: 4px 18px; flex-wrap: wrap; font-size: 15px; font-weight: 600; flex: 1; }
 .cab__nav a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
 .cab__nav a[aria-current="page"] { border-bottom-color: var(--bermellon); }
+.cab__idioma { flex: none; font-size: 14px; font-weight: 600; color: var(--gris); text-decoration: none; padding: 4px 2px; border-bottom: 1px dotted currentColor; }
+.cab__idioma:hover { color: var(--bermellon); }
 .cab__wa { flex: none; font-size: 15px; font-weight: 700; text-decoration: none; background: var(--tinta); color: var(--papel); padding: 9px 16px; border-radius: 999px; }
 .cab__wa:hover { background: var(--bermellon); color: #fff; }
 @media (max-width: 760px) {
   .cab .envoltura { gap: 10px 16px; }
   .cab__nav { order: 3; flex-basis: 100%; overflow-x: auto; flex-wrap: nowrap; white-space: nowrap; padding-bottom: 4px; }
-  .cab__wa { margin-left: auto; padding: 7px 13px; font-size: 14px; }
+  .cab__idioma { margin-left: auto; }
+  .cab__wa { padding: 7px 13px; font-size: 14px; }
 }
 
 /* ---------- Migas ---------- */

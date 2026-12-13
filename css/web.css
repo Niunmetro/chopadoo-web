@@ -31,6 +31,10 @@
 .barra__nav a.aqui { color: var(--bermellon); }
 .barra__compas { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gris); white-space: nowrap; }
 .barra__compas i { font-style: normal; color: var(--bermellon); }
+.barra__idioma { font: 500 11px var(--mono); letter-spacing: .12em; color: var(--gris); text-decoration: none; padding: 10px 6px; white-space: nowrap; }
+.barra__idioma:hover { color: var(--bermellon); }
+.indice__idioma { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.indice__idioma:hover { color: var(--bermellon-vivo); }
 .barra__quiero, .boton-lleno {
   display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px;
   background: var(--bermellon); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap;
@@ -51,7 +55,7 @@
   [id] { scroll-margin-top: 116px; }
   .barra { flex-wrap: wrap; row-gap: 0; padding: 6px 8px 0 16px; border-radius: 24px; }
   .barra__compas { display: none; }
-  .barra__quiero { margin-left: auto; }
+  .barra__idioma { margin-left: auto; }
   .barra__menu { display: inline-flex; align-items: center; }
   /* las secciones, en una tira que se desliza con el dedo */
   .barra__nav {

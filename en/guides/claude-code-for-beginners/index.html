@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude Code for Beginners on Windows | Chopadoo</title>
+<meta name="description" content="Claude Code for beginners, no coding needed: install it on Windows, pick your folder, understand permissions and fix the most common snags.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F1F3EC">
+<link rel="canonical" href="https://chopadoo.com/en/guides/claude-code-for-beginners/">
+<link rel="alternate" hreflang="es" href="https://chopadoo.com/guias/claude-code-para-principiantes/">
+<link rel="alternate" hreflang="en" href="https://chopadoo.com/en/guides/claude-code-for-beginners/">
+<link rel="alternate" hreflang="x-default" href="https://chopadoo.com/en/guides/claude-code-for-beginners/">
+<meta property="og:title" content="Claude Code for Beginners on Windows">
+<meta property="og:description" content="Claude Code for beginners, no coding needed: install it on Windows, pick your folder, understand permissions and fix the most common snags.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Chopadoo">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:url" content="https://chopadoo.com/en/guides/claude-code-for-beginners/">
+<meta property="og:image" content="https://chopadoo.com/img/og_chopadoo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="preload" href="/fonts/archivo.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/css/pagina.css?v=1213b">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://chopadoo.com/#org",
+   "name": "Chopadoo",
+   "url": "https://chopadoo.com/",
+   "logo": "https://chopadoo.com/img/favicon.svg",
+   "telephone": "+34652340014",
+   "areaServed": "ES"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://chopadoo.com/en/#web",
+   "url": "https://chopadoo.com/en/",
+   "name": "Chopadoo",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://chopadoo.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://chopadoo.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://chopadoo.com/en/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Claude Code for beginners, with no coding",
+     "item": "https://chopadoo.com/en/guides/claude-code-for-beginners/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://chopadoo.com/en/guides/claude-code-for-beginners/#pagina",
+   "url": "https://chopadoo.com/en/guides/claude-code-for-beginners/",
+   "name": "Claude Code for Beginners on Windows",
+   "description": "Claude Code for beginners, no coding needed: install it on Windows, pick your folder, understand permissions and fix the most common snags.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://chopadoo.com/en/#web"
+   }
+  },
+  {
+   "@type": "Article",
+   "headline": "Claude Code for beginners, with no coding",
+   "description": "Claude Code for beginners, no coding needed: install it on Windows, pick your folder, understand permissions and fix the most common snags.",
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "author": {
+    "@id": "https://chopadoo.com/#org"
+   },
+   "publisher": {
+    "@id": "https://chopadoo.com/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://chopadoo.com/en/guides/claude-code-for-beginners/#pagina"
+   },
+   "image": "https://chopadoo.com/img/og_chopadoo.jpg"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I use Claude Code without knowing how to code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You write in plain English what you want, as if talking to a person, and Claude does the technical work on your computer. You read what it proposes, answer and press Allow when it asks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Claude Code work with the free account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Code tab doesn't appear on the free plan. You need the Pro plan or a higher one, which you pay to Claude separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why can't I see the Code tab in Claude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is almost always one of two things: your account is free or the app is out of date. Check that you have Pro in your account settings and download the app again from claude.com/download."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Claude ask me for permission at every step?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because it is in the mode that asks about everything. It is a safety measure. You can switch to Accept edits mode, which lets it create and change files without asking, or answer \"Yes, and don't ask again\" when it asks for a specific permission."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I open a new chat without losing what I already have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open a new conversation in the same folder. Everything in the folder stays there. If what you want is a different business, choose a different folder, because the folder is what decides where your conversations go."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Claude Code on a Mac or on my phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Chopadoo course is designed for Windows only. To install the kit you need a computer running Windows 10 or 11. A phone or tablet won't work for installing."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="cab"><div class="envoltura">
+  <a class="cab__logo" href="/en/" aria-label="ChopaDoo, home"><img src="/img/logo.svg" width="104" height="22" alt="ChopaDoo"></a>
+  <nav class="cab__nav" aria-label="Sections"><a href="/en/">The course</a><a href="/en/reel-editing/">Reel editing</a><a href="/en/websites-for-small-businesses/">Websites</a><a href="/en/reel-examples/">Examples</a><a href="/en/guides/">Guides</a></nav>
+  <a class="cab__idioma" href="/guias/claude-code-para-principiantes/" hreflang="es" lang="es" title="Leer esta página en español">Español</a>
+  <a class="cab__wa" href="https://wa.me/34652340014?text=Hi%2C%20I%20found%20you%20on%20chopadoo.com%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">Message us</a>
+</div></header>
+<main>
+<nav class="migas envoltura" aria-label="You are here"><ol><li><a href="/en/">Home</a></li><li><a href="/en/guides/">Guides</a></li><li aria-current="page">Claude Code for beginners, with no coding</li></ol></nav>
+<header class="portadilla envoltura">
+  <p class="portadilla__tipo">Guide</p>
+  <h1>Claude Code for beginners, with no coding</h1>
+  <p class="portadilla__entrada">How to install the Claude app on Windows, use the Code tab with your folder and handle permissions without getting lost. Written for people who have never touched anything technical.</p>
+  <p class="portadilla__fecha">Updated December 10, 2026</p>
+</header>
+<article class="cuerpo envoltura">
+<h2>What Claude Code is and what the desktop app is</h2>
+<p>Claude is an artificial intelligence you talk to in writing. On the web or in the app you can use it as a chat: you ask, it answers. Claude Code is the other half. Inside the same desktop app there is a tab called <strong>Code</strong>. There Claude doesn't just answer: it works with the files in a folder on your computer. It creates documents, organizes folders, installs programs and builds videos, always with your permission.</p>
+<p>The name scares people because it sounds like programming. In practice you don't write code. You write sentences like "Read this file and guide me step by step" or "make me a poster with this phrase". Claude does the technical part and you direct. If you searched for Claude Code for beginners, this is what you need to know: you talk to it in plain everyday language and it does the technical work on your computer.</p>
+<p>To picture it: the Claude chat is like asking someone a question over the phone. The Code tab is like having them sit next to you, with access to one specific folder on your desk.</p>
+
+<h2>What you need to get started</h2>
+<ul>
+<li>A computer with Windows 10 or 11, an internet connection and about 6 GB free.</li>
+<li>A Claude account with the Pro plan, which you pay to Claude separately. The free plan doesn't include Claude Code, which is why many people can't find the tab.</li>
+<li>A quiet while. Installing the app takes a few minutes. If you are also going to install the Chopadoo course system, plan for 30 to 45 minutes.</li>
+</ul>
+<p>You don't need to know computing. It helps to know where the Downloads folder is and what a ZIP file is. If you aren't sure, don't worry: Claude explains it if you ask.</p>
+
+<h2>Install the Claude app and sign in</h2>
+<ol class="pasos">
+<li>Go to claude.com/pricing (or claude.ai), create your account with your email and choose the Pro plan. You pay on Claude's website.</li>
+<li>Go to claude.com/download and download the Windows version.</li>
+<li>Open the downloaded file, from the browser bar or from the Downloads folder, and follow the steps like any other program.</li>
+<li>Open the Claude app and sign in with your Pro account.</li>
+<li>Click the <strong>Code</strong> tab, at the top of the app. That is where Claude can work with your files.</li>
+</ol>
+<p class="nota">If Windows shows a warning when you open the installer, read which program it is before continuing. An installer downloaded from claude.com/download is the one you are looking for.</p>
+<p>Buttons can move around with updates, and the app may show up in another language. Look for the same text or the same position. One student had it in French and the folder worked the same.</p>
+
+<h2>The Code tab and the folder: what decides where your chats go</h2>
+<p>This is the most frequent snag for people starting out. In the Code tab, every conversation lives inside a folder on your computer. The app calls each working folder an "environment". What decides which project a conversation belongs to is the <strong>folder</strong>, not the name you give it.</p>
+<p>To open the working folder for the first time:</p>
+<ol class="pasos">
+<li>In the Code tab, look under the text box and check that it says <strong>Local</strong>.</li>
+<li>Click the folder selector and choose <strong>Open folder…</strong>.</li>
+<li>Find the folder you want to use, for example one you unzipped into Documents, and accept.</li>
+<li>If the app asks whether you trust the folder, say yes when it is your own.</li>
+</ol>
+<p>A check that saves trouble: if you download a ZIP, work with the unzipped folder (with the yellow icon), not the ZIP file. And make sure there isn't a folder inside another with the same name. If you opened the inner folder or the outer one, Claude may not find the files it is looking for.</p>
+
+<h3>One business or project, one folder</h3>
+<p>If you want a second project, you need a second folder. One student lived it like this: she wanted a new project, but every new chat landed inside the previous project's folder, no matter how much she told Claude to create a new folder. She changed the name in the creation window but left the old folder in place. That is why it stayed the same.</p>
+<p>What worked was this:</p>
+<ul>
+<li>Remove the old folder from the folder list of the new environment. A cross appears when you hover over it.</li>
+<li>Add a separate folder, in a normal place on the disk and not in a synced folder like Google Drive.</li>
+<li>Give it a name and create the environment.</li>
+<li>Open a new conversation in that environment.</li>
+</ul>
+<p>There are also two "+" buttons that look alike and do different things. One creates a new project and the other adds a conversation inside a project that already exists. If you press the wrong one, the conversation ends up in the folder you didn't want. In your version they may change color or position, so hover over them and read what each says.</p>
+<p>There is a shortcut another student used: tell Claude, in the same conversation, "I want to do this same thing with another company, guide me step by step, I don't know where things are". Claude guides you and creates the new folder with you. Asking it to guide you and to ask you what it needs usually works better than guessing.</p>
+
+<h2>Permissions and modes</h2>
+<p>The first time Claude wants to install something or run a program, it shows you a box with what it is going to do and two options: Allow or Deny. It is normal and it is a protection. Claude works on your computer for real, and that is why it asks you.</p>
+<p>Under the text box there is a permissions selector. In the Chopadoo visual guide these modes appear:</p>
+<ul>
+<li><strong>Ask permissions</strong>: asks about everything. The safest and the slowest.</li>
+<li><strong>Accept edits</strong>: accepts changes to files without asking, but still asks permission to install programs. It is the one we recommend for starting out.</li>
+<li><strong>Plan mode</strong>: only plans. It tells you what it would do, without touching anything.</li>
+</ul>
+<p>Besides these three, there is a mode that allows everything without asking, called Bypass Permissions. You have to turn it on first in the app settings. With it Claude can work on its own while you are away, and that is exactly its risk: it runs whatever it decides without your seeing it first. Use it only in a safe environment, with a folder of your own and no important files you don't have copied elsewhere. When you start, take advantage of seeing what it asks for: that is how you learn what it does.</p>
+
+<h3>If Claude stops waiting for your yes</h3>
+<p>Many people complain that the work stalls waiting for an answer. There are three ways to reduce it without skipping safety:</p>
+<ul>
+<li>Switch to Accept edits so it doesn't ask about every change to files.</li>
+<li>When it asks for a permission you already know is right, choose "Yes, and don't ask again".</li>
+<li>When you send a long task, ask: "send me now all the permissions you will need, I'm going to be away from the computer".</li>
+</ul>
+
+<h2>A new conversation in the same folder</h2>
+<p>A long conversation uses more of your plan's usage limit and ends up hard to follow. It is a good idea to open a new conversation when you change task. You open it with the new conversation button, top left, and you do it inside the same folder. That way Claude keeps everything in it: your files, your rules and what you already did.</p>
+<p>What it doesn't keep is the memory of the previous chat. If you stopped halfway, tell it: "Continue where we left off". It also works when you get the notice that you have reached your usage limit. The Pro plan resets every few hours: wait until the time the notice gives and write that sentence. To use less, use the Sonnet model for day-to-day work and one conversation per big task.</p>
+<p>If you close the app halfway or the computer shuts down, the work done in the folder isn't lost either. Open the same folder and ask it to continue.</p>
+
+<h2>How to write to Claude</h2>
+<ul>
+<li>Write in normal sentences, like to a person. No commands needed.</li>
+<li>Ask for one thing at a time. "Make me a poster with this phrase" works better than a list of ten tasks.</li>
+<li>Drag a PDF or a photo into the box if you want it to use them.</li>
+<li>If you don't know what to ask, explain your problem and tell it to ask you whatever it needs.</li>
+<li>Never type passwords or keys into the conversation. If a key is needed, save it in a separate file in your folder, which you can open with Notepad, and tell Claude where it is.</li>
+<li>Always review what it gives back. Claude works fast and sometimes makes mistakes, so the last look is yours.</li>
+</ul>
+<p>When you correct something, ask it to write it down as a rule for next time. That way the system learns with you.</p>
+
+<h2>Common problems and how to fix them</h2>
+<h3>I can't see the Code tab</h3>
+<p>Your account is free or the app is out of date. Check that you have the Pro plan in your account settings and download the app again from claude.com/download. If the notice says "Claude Code not available", you need Pro or higher.</p>
+<h3>Claude can't find the files or I opened a different folder</h3>
+<p>Look, under the text box, at which folder is open. It may be another business's folder or the wrong folder inside a ZIP. Open the right one with <strong>Open folder…</strong>. A typical symptom: the result comes out with the colors or name of another project.</p>
+<h3>My new chats land in the previous project's folder</h3>
+<p>Most likely you changed the name and not the folder, or you pressed the "+" button that adds inside an existing project. Check the environment's folder list and choose a new folder, as in the section above.</p>
+<h3>It asks for permission at every step</h3>
+<p>You are in the mode that asks about everything. Switch to Accept edits, or choose "Yes, and don't ask again" on permissions you already know.</p>
+<h3>"You have reached your usage limit" appears</h3>
+<p>The Pro plan resets every few hours. Wait until the time it gives and write "continue where we left off". Don't leave everything for the last day: spread the installations over several days.</p>
+<h3>Windows warns or the installer gets stuck</h3>
+<p>Windows may show a warning for downloaded programs. Read which program it is and, if it is the one you just downloaded from the official site, continue. If an installer gets stuck, tell Claude what you see and take a screenshot to ask for help.</p>
+
+<aside class="cta"><p>All of this, with short videos and with Claude guiding you on your own computer, is module 3 of the Chopadoo course. The course is not on sale yet: it opens very soon.</p><a class="boton" href="/en/">See the AI course for reels and websites</a></aside>
+
+<h2>What you can do once it is working</h2>
+<p>With the folder chosen well and the permissions set to your liking, you can ask it for real work. Two examples with their own guide:</p>
+<ul>
+<li><a href="/en/guides/make-reels-with-ai/">How to make reels with AI</a>, from the phone video to the captioned reel.</li>
+<li><a href="/en/guides/build-your-business-website-with-ai/">How to build your business website with AI</a>, with your real details.</li>
+</ul>
+<p>If you would rather not do it yourself, you can look at <a href="/en/reel-editing/">reel editing for small businesses</a>. And in the <a href="/en/guides/">guides index</a> you will find the rest.</p>
+</article>
+<section class="faq envoltura" aria-labelledby="t-faq"><h2 id="t-faq">Frequently asked questions</h2><details><summary>Can I use Claude Code without knowing how to code?</summary><p>Yes. You write in plain English what you want, as if talking to a person, and Claude does the technical work on your computer. You read what it proposes, answer and press Allow when it asks.</p></details><details><summary>Does Claude Code work with the free account?</summary><p>No. The Code tab doesn&#x27;t appear on the free plan. You need the Pro plan or a higher one, which you pay to Claude separately.</p></details><details><summary>Why can&#x27;t I see the Code tab in Claude?</summary><p>It is almost always one of two things: your account is free or the app is out of date. Check that you have Pro in your account settings and download the app again from claude.com/download.</p></details><details><summary>Why does Claude ask me for permission at every step?</summary><p>Because it is in the mode that asks about everything. It is a safety measure. You can switch to Accept edits mode, which lets it create and change files without asking, or answer &quot;Yes, and don&#x27;t ask again&quot; when it asks for a specific permission.</p></details><details><summary>How do I open a new chat without losing what I already have?</summary><p>Open a new conversation in the same folder. Everything in the folder stays there. If what you want is a different business, choose a different folder, because the folder is what decides where your conversations go.</p></details><details><summary>Can I use Claude Code on a Mac or on my phone?</summary><p>The Chopadoo course is designed for Windows only. To install the kit you need a computer running Windows 10 or 11. A phone or tablet won&#x27;t work for installing.</p></details></section>
+<section class="relacionadas envoltura" aria-labelledby="t-rel"><h2 id="t-rel">Keep exploring</h2><ul class="tarjetas"><li><a href="/en/reel-examples/"><b>Reel examples for small businesses: eight samples to borrow ideas from</b><span>Eight sample reels: physical therapy, florist, bakery, guesthouse, accountant, hair salon and two real projects.</span></a></li><li><a href="/en/guides/make-reels-with-ai/"><b>How to make reels with AI for your business, step by step</b><span>From idea to published reel: format, filming, hook, captions, cover, music and review.</span></a></li><li><a href="/en/guides/build-your-business-website-with-ai/"><b>Build your business website with AI, step by step</b><span>Sections, details, style, free publishing and basic SEO for a small business website built with AI.</span></a></li><li><a href="/en/reel-editing/"><b>Reel and short editing for your small business</b><span>Thirty reels a month for €499, or €20 each. You film, we edit.</span></a></li><li><a href="/en/websites-for-small-businesses/"><b>Websites for small businesses: see it first, then pay</b><span>Express €149, Business €490, Premium from €1,200, or monthly from €29.</span></a></li></ul></section>
+</main>
+<footer class="pie"><div class="envoltura">
+  <p class="pie__lema">AI does the work. <span>You direct.</span></p>
+  <div class="pie__rejilla">
+    <div><h2>Chopadoo</h2><ul><li><a href="/en/">AI course for reels and websites</a></li></ul></div>
+    <div><h2>We do it for you</h2><ul><li><a href="/en/reel-editing/">Reel editing for small businesses</a></li><li><a href="/en/websites-for-small-businesses/">Websites for small businesses</a></li><li><a href="/en/reel-examples/">Reel examples</a></li></ul></div>
+    <div><h2>Guides</h2><ul><li><a href="/en/guides/claude-code-for-beginners/">Claude Code for beginners, with no coding</a></li><li><a href="/en/guides/make-reels-with-ai/">How to make reels with AI for your business, step by step</a></li><li><a href="/en/guides/build-your-business-website-with-ai/">Build your business website with AI, step by step</a></li><li><a href="/en/guides/">All guides</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="https://wa.me/34652340014?text=Hi%2C%20I%20found%20you%20on%20chopadoo.com%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp: +34 652 34 00 14</a></li></ul></div>
+  </div>
+  <p class="pie__letra">Chopadoo · chopadoo.com · Prices are in euros, excluding VAT. The six businesses in the samples and the three example websites are made up. InMotion Armenia, Jiu-Jitsu Interior and the real websites are real work.</p>
+</div></footer>
+</body>
+</html>

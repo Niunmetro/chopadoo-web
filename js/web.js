@@ -1,6 +1,8 @@
 /* Chopadoo · barra, menú y animaciones de las secciones. Sin dependencias. */
 (() => {
   const raiz = document.documentElement;
+  const EN = raiz.lang === 'en';
+  const T = (es, en) => EN ? en : es;
   const quieto = raiz.classList.contains('quieta');
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const $ = (s, d = document) => d.querySelector(s);
@@ -55,7 +57,7 @@
     if (n !== pasoActivo) {
       pasoActivo = n;
       pasos.forEach((el, i) => el.classList.toggle('activo', i === n));
-      comoNum.textContent = `compás ${n + 1} de ${pasos.length}`;
+      comoNum.textContent = T(`compás ${n + 1} de ${pasos.length}`, `measure ${n + 1} of ${pasos.length}`);
     }
   };
 
@@ -113,7 +115,7 @@
   mandos.addEventListener('submit', e => e.preventDefault());
   mandos.addEventListener('pointerdown', e => { punto = { x: e.clientX, y: e.clientY }; });
   mandos.nombre.addEventListener('input', () => {
-    const v = mandos.nombre.value.trim() || 'Tu negocio';
+    const v = mandos.nombre.value.trim() || T('Tu negocio', 'Your business');
     nombres.forEach(n => { n.textContent = v; });
   });
   $$('input[name="color"]', mandos).forEach(radio => radio.addEventListener('change', () => {
@@ -133,12 +135,12 @@
 
   /* ---------- Muestras: bucle mudo a la vista, reel entero al tocar ---------- */
   const disco = $('.disco'), reels = $$('.reel');
-  const ruta = (reel, entero) => `media/muestras/${reel.dataset.clave}${entero ? '' : '_bucle'}.mp4`;
+  const ruta = (reel, entero) => `/media/muestras/${reel.dataset.clave}${entero ? '' : '_bucle'}.mp4`;
   const tocar = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
   const aBucle = reel => {
     const v = $('video', reel);
     reel.classList.remove('suena');
-    $('button span', reel).textContent = 'con sonido';
+    $('button span', reel).textContent = T('con sonido', 'with sound');
     v.pause(); v.controls = false; v.muted = true; v.loop = true;
     v.src = ruta(reel, false);
     if (reel.dataset.vista && !quieto) tocar(v);
@@ -147,7 +149,7 @@
     reels.forEach(o => { if (o !== reel && o.classList.contains('suena')) aBucle(o); });
     const v = $('video', reel);
     reel.classList.add('suena');
-    $('button span', reel).textContent = 'parar';
+    $('button span', reel).textContent = T('parar', 'stop');
     v.loop = false; v.muted = false; v.controls = true;
     v.src = ruta(reel, true);
     tocar(v);
@@ -184,8 +186,8 @@
     return el;
   };
   [44, 194].forEach(y0 => { for (let i = 0; i < 5; i++) crea('line', { x1: 0, x2: 1200, y1: y0 + i * 12, y2: y0 + i * 12 }); });
-  crea('text', { x: 0, y: 28 }).textContent = 'tú';
-  crea('text', { x: 0, y: 178 }).textContent = 'la IA';
+  crea('text', { x: 0, y: 28 }).textContent = T('tú', 'you');
+  crea('text', { x: 0, y: 178 }).textContent = T('la IA', 'the AI');
   const TU = [[150, 80], [390, 56], [630, 68], [850, 44], [1070, 62]];
   TU.forEach(([x, y]) => {
     crea('ellipse', { class: 'tu', cx: x, cy: y, rx: 14, ry: 10, transform: `rotate(-20 ${x} ${y})` });
@@ -245,7 +247,7 @@
   /* ---------- Movimiento: se puede parar ---------- */
   const mov = $('.pie__mov');
   if (mov) {
-    mov.textContent = quieto ? 'Activar el movimiento' : 'Parar el movimiento';
+    mov.textContent = quieto ? T('Activar el movimiento', 'Turn motion on') : T('Parar el movimiento', 'Stop motion');
     mov.addEventListener('click', () => {
       try { localStorage.setItem('chopadoo-quieta', quieto ? '0' : '1'); } catch (e) {}
       location.reload();
