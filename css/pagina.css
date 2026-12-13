@@ -152,3 +152,42 @@ a:hover { color: var(--bermellon); }
 .pie__letra { font-size: 14px; color: var(--niebla); margin: 32px 0 0; max-width: 70ch; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ---------- Test de vídeo y regalo (páginas /test-video-para-negocios/ y /regalo/diez-reels/) ---------- */
+.test [hidden] { display: none !important; }
+.test { max-width: 720px; }
+.test .pregunta { border: 1px solid var(--niebla); border-radius: var(--radio); background: #fff; padding: 16px 16px 14px; margin: 14px 0 0; min-width: 0; }
+.test .pregunta legend { font-weight: 700; font-size: 18px; line-height: 1.35; padding: 0 6px; max-width: 100%; }
+.test .pregunta__n { color: var(--bermellon); }
+.test .opciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.test .opciones label { flex: 1 1 80px; position: relative; cursor: pointer; }
+.test .opciones input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.test .opciones span { display: block; text-align: center; padding: 12px 10px; min-height: 48px; border: 2px solid var(--niebla); border-radius: 999px; font-weight: 650; font-size: 16px; line-height: 1.25; background: var(--papel); }
+.test .opciones input:checked + span { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.test .opciones input:focus-visible + span { outline: 3px solid var(--bermellon-vivo); outline-offset: 2px; }
+.test .pregunta.falta { border-color: var(--bermellon); }
+.test__acciones { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.test button.boton { border: 0; font: inherit; font-weight: 750; cursor: pointer; }
+.test button.boton.suave { background: transparent; color: var(--tinta); border: 2px solid var(--tinta); }
+.test__resultado:empty { display: none; }
+.test__resultado { margin-top: 24px; background: #fff; border: 2px solid var(--tinta); border-radius: var(--radio); padding: 22px 20px; }
+.test__resultado h3 { margin: 0 0 6px; font-size: 26px; line-height: 1.15; }
+.test__resultado h4 { margin: 18px 0 4px; font-size: 18px; }
+.test__resultado p { margin: 8px 0 0; }
+.test__nota { font-family: var(--mono); font-size: 14px; color: var(--gris); }
+.test__aviso { font-weight: 700; color: var(--bermellon); }
+.test__barras { list-style: none; padding: 0; margin: 12px 0 0; }
+.test__barras li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; font-size: 16px; }
+.test__barras li + li { margin-top: 10px; }
+.test__barras progress { grid-column: 1 / -1; width: 100%; height: 10px; accent-color: var(--bermellon); }
+.test__enlaces { padding-left: 1.2em; }
+.cuerpo .test__resultado .boton { margin-top: 14px; }
+
+/* Regalo: lista de diez ideas */
+ol.ideas, .cuerpo ol.ideas { list-style: none; padding: 0; counter-reset: idea; max-width: 720px; }
+.ideas > li { counter-increment: idea; background: #fff; border: 1px solid var(--papel-2); border-radius: var(--radio); padding: 18px 18px 16px 18px; margin: 0; }
+.ideas > li + li { margin-top: 14px; }
+.ideas h3 { margin: 0 0 8px !important; font-size: 21px; }
+.ideas h3::before { content: counter(idea) ". "; color: var(--bermellon); }
+.ideas p { margin: 6px 0 0; }
+.ideas .frase { font-family: var(--mano); font-size: 18px; background: color-mix(in srgb, var(--rotulador) 32%, var(--papel)); padding: 10px 14px; border-radius: 10px; }
